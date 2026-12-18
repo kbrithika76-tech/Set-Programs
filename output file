@@ -1,5 +1,17 @@
 Output:
 
+{'orange', 'apple', 'mango'}
+3
+{'apple', 'mango'}
+e
+a
+not unique
+3
+4
+apple
+Pangram
+
+----methods.py-----
 add: None
 update: None
 set A: {70, 40, 10, 80, 20, 90, 30}
