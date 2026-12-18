@@ -1,0 +1,20 @@
+Output:
+
+add: None
+update: None
+set A: {70, 40, 10, 80, 20, 90, 30}
+length: 7
+remove: None
+discard: None
+pop 80
+backup: {90, 70, 40, 10, 30}
+union: {70, 40, 10, 80, 50, 90, 60, 30}
+intersection: {40, 30}
+difference: {80, 10, 90, 70}
+Symmetric difference: {70, 10, 80, 50, 90, 60}
+subset: False
+superset: False
+disjoint: False
+Clear Set: set()
+Length: 0
+Backup: {90, 70, 40, 10, 30}
